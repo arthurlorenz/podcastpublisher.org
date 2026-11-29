@@ -5,7 +5,7 @@ const groups = [
     ['Installation', '/get-started'],
     ['Create a podcast', '/get-started/create-podcast'],
     ['Add an episode', '/get-started/add-episode'],
-    ['Make an episode page', '/get-started/episode-page'],
+    ['Episode pages', '/get-started/episode-page'],
     ['Check and share the feed', '/get-started/feed'],
     ['Submit to directories', '/get-started/directories']
   ] },
